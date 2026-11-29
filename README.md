@@ -25,16 +25,16 @@ behavior of the consuming project in any way.
 Our development guidelines are divided into focused documents. Review them before contributing:
 
 1. **[Project Convention](Documentation/ProjectConvention.md)**  
-   Defines repository layout, assembly definition (`.asmdef`) boundaries, additive scene workflows, and Addressables asset management strategy.
+   Defines repository layout, branches and own-package setup, assembly definition (`.asmdef`) boundaries, tests, additive scene workflows, and asset management strategy.
 
 2. **[Coding Convention](Documentation/CodingConvention.md)**  
-   Defines C# style rules, architecture patterns, naming conventions, formatting standards, and Unity performance profiles.
+   Defines the C# language baseline, formatting, naming, nullability, Unity-specific rules, architecture ("where code lives"), comments, library usage (async, logging, DI, messaging), and a reference `.editorconfig`.
 
 3. **[Unity Conventional Commit System](Documentation/UnityConventionalCommitSystem.md)**  
    Defines semantic commit structure, Unity-specific scope taxonomy, breaking change conventions, and automation-oriented commit workflows.
 
 4. **[Semantic Versioning](Documentation/SemanticVersioning.md)**  
-   Defines release versioning semantics, commit-to-version mapping, changelog generation rules, compatibility expectations, and release automation workflows.
+   Defines release versioning semantics, commit-to-version mapping, pre-1.0 rules, changelog generation, compatibility expectations, and release tooling.
 
 All specific styling and architectural decisions are evaluated with the assistance of AI trained on a broad corpus of real-world software. This ensures that our conventions reflect established engineering practices observed across the wider software industry—not isolated personal preferences.
 
@@ -45,6 +45,8 @@ All specific styling and architectural decisions are evaluated with the assistan
 ### Consistency is more valuable than perfection
 
 The strength of any convention lies in its consistent application. Favor uniformity across the project over individual stylistic preferences. Avoid prolonged debates over trivial formatting details—consistency serves the team better than subjective ideals.
+
+When these conventions change, existing code is not rewritten. New files follow the current rules; an existing file keeps one style throughout and is not mixed with a second one. Projects may add project-specific rules in their own `Documentation/` folder.
 
 ### Write systems for humans first
 

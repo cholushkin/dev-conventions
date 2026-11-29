@@ -118,6 +118,8 @@ Recommended scopes:
 | `analytics` | Telemetry and analytics |
 | `security` | Security-related changes |
 
+Projects may add their own scopes for their main features or modules (e.g. `player`, `inventory`, `config`). List them in the project's documentation and use them consistently.
+
 ---
 
 # Commit Description Rules
@@ -263,6 +265,12 @@ BREAKING CHANGE: old save files are incompatible
 
 ```text
 docs(readme): add local multiplayer setup guide
+```
+
+## Release
+
+```text
+chore(release): 1.4.0
 ```
 
 ---

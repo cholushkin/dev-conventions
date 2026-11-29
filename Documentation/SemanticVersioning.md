@@ -175,6 +175,24 @@ The release process should remain deterministic and reproducible.
 
 ---
 
+# Pre-1.0 and Prototype Builds
+
+While a project is below `1.0.0`, the public contract isn't stable yet:
+
+- `feat` and breaking changes bump MINOR (`0.4.0` → `0.5.0`).
+- `fix` and `perf` bump PATCH.
+- Move to `1.0.0` when the first public release ships.
+
+---
+
+# Release Tooling
+
+- The release tool calculates the bump from the commit types since the last version tag. It never assumes PATCH.
+- The version change is committed as `chore(release): X.Y.Z` and tagged `X.Y.Z` (or `vX.Y.Z`, consistently per repository).
+- Builds between releases may carry a build number or pre-release suffix (`0.5.0-dev.12`) instead of a new version.
+
+---
+
 # Automation Rules
 
 - versioning must be derivable from commit history
