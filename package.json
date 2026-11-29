@@ -1,6 +1,6 @@
 {
   "name": "com.qcat.dev-conventions",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "displayName": "Dev Conventions",
   "description": "Markdown reference docs for coding conventions, project folder structure, semantic versioning, and the Unity conventional-commit workflow. Documentation-only package - no runtime or editor code.",
   "unity": "2021.3",
